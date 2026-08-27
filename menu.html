@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SAVORA restaurant menu.">
+  <title>Menu — SAVORA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+<header class="site-header scrolled" id="siteHeader">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">S</span><span>SAVORA</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a><a class="active" href="menu.html">Menu</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+      <a class="nav-cart" href="cart.html">Cart <span id="cartCount">0</span></a>
+      <a class="btn btn-small" href="reservation.html">Book a Table</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">OUR MENU</p>
+      <h1>Made with care.<br><em>Served with soul.</em></h1>
+      <p>Seasonal plates, familiar favourites and a few surprises from our kitchen.</p>
+    </div>
+  </section>
+
+  <section class="menu-section section">
+    <div class="container">
+      <div class="menu-toolbar">
+        <div class="categories" id="categories"></div>
+        <label class="search-box">
+          <span>⌕</span>
+          <input id="menuSearch" type="search" placeholder="Search dishes..." aria-label="Search dishes">
+        </label>
+      </div>
+
+      <div class="menu-grid" id="menuGrid"></div>
+      <div class="empty-menu" id="emptyMenu" hidden>
+        <div>✦</div>
+        <h2>Nothing on the menu.</h2>
+        <p>Try another search or category.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><a class="brand footer-brand" href="index.html"><span class="brand-mark">S</span><span>SAVORA</span></a><p class="footer-tagline">Taste the moment.</p></div>
+    <div><p class="footer-title">Explore</p><a href="menu.html">Menu</a><a href="about.html">Our Story</a><a href="reservation.html">Reservations</a></div>
+    <div><p class="footer-title">Visit</p><p>12 Garden Lane<br>New Delhi, India</p><p>Mon–Sun · 12:00–23:00</p></div>
+    <div><p class="footer-title">Follow</p><a href="#">Instagram</a><a href="#">Facebook</a><a href="contact.html">Contact us</a></div>
+  </div>
+  <div class="container footer-bottom"><span>© 2026 SAVORA. All rights reserved.</span><span>Made with good taste.</span></div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/main.js"></script>
+<script src="js/menu.js"></script>
+</body>
+</html>
